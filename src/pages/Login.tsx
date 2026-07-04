@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { signInWithPopup, signInWithEmailAndPassword, createUserWithEmailAndPassword } from 'firebase/auth';
 import { auth, googleProvider } from '../lib/firebase';
 import { useNavigate } from 'react-router-dom';
-import { FcGoogle } from 'react-icons/fc'; // Need to use standard icon or just text if react-icons is missing
 
 export default function Login() {
   const navigate = useNavigate();
