@@ -1,0 +1,6 @@
+{
+  "name": "Kiddoo Baby Store",
+  "description": "Business profile for Kiddoo Baby Store in Nellore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
