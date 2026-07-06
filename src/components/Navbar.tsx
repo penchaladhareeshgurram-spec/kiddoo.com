@@ -93,11 +93,11 @@ export default function Navbar() {
         {/* Navigation Links */}
         <nav className="hidden lg:flex items-center gap-8 pb-4">
           <Link to="/" className="text-slate-800 font-bold hover:text-[#EE4D91] transition-colors">Home</Link>
-          <Link to="/" className="text-slate-600 font-bold hover:text-[#EE4D91] transition-colors">Shop All</Link>
-          <Link to="/" className="text-slate-600 font-bold hover:text-[#EE4D91] transition-colors">Babies (0-2)</Link>
-          <Link to="/" className="text-slate-600 font-bold hover:text-[#EE4D91] transition-colors">Toddlers (2-5)</Link>
-          <Link to="/" className="text-slate-600 font-bold hover:text-[#EE4D91] transition-colors">Kids (5-10)</Link>
-          <Link to="/" className="text-[#EE4D91] font-bold hover:text-[#d44180] transition-colors">Sale %</Link>
+          <Link to="/shop" className="text-slate-600 font-bold hover:text-[#EE4D91] transition-colors">Shop All</Link>
+          <Link to="/shop?age=0-2" className="text-slate-600 font-bold hover:text-[#EE4D91] transition-colors">Babies (0-2)</Link>
+          <Link to="/shop?age=2-5" className="text-slate-600 font-bold hover:text-[#EE4D91] transition-colors">Toddlers (2-5)</Link>
+          <Link to="/shop?age=5-10" className="text-slate-600 font-bold hover:text-[#EE4D91] transition-colors">Kids (5-10)</Link>
+          <Link to="/shop?sale=true" className="text-[#EE4D91] font-bold hover:text-[#d44180] transition-colors">Sale %</Link>
         </nav>
       </div>
     </header>

@@ -4,6 +4,8 @@ import CategorySection from '../components/CategorySection';
 import ProductGrid from '../components/ProductGrid';
 import { products, categories } from '../data/mockData';
 
+import { Link } from 'react-router-dom';
+
 export default function Home() {
   return (
     <main>
@@ -25,9 +27,9 @@ export default function Home() {
             <p className="text-lg text-slate-700 mb-8 max-w-md mx-auto md:mx-0">
               Get everything you need for your little one's first months and save up to 30%.
             </p>
-            <button className="px-8 py-4 bg-white text-slate-900 rounded-full font-bold text-lg hover:bg-slate-50 transition-colors shadow-md">
+            <Link to="/shop?sale=true" className="inline-block px-8 py-4 bg-white text-slate-900 rounded-full font-bold text-lg hover:bg-slate-50 transition-colors shadow-md">
               Shop Bundles
-            </button>
+            </Link>
           </div>
           <div className="flex-1 relative w-full max-w-md">
             <img 

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Category } from '../types';
 import * as Icons from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 interface Props {
   categories: Category[];
@@ -20,9 +21,9 @@ export default function CategorySection({ categories }: Props) {
             const Icon = Icons[category.iconName] || Icons.HelpCircle;
             
             return (
-              <a 
+              <Link 
                 key={category.id} 
-                href="#"
+                to={`/shop?category=${encodeURIComponent(category.name)}`}
                 className="flex flex-col items-center group"
               >
                 <div className={`w-24 h-24 md:w-32 md:h-32 rounded-[2rem] ${category.color} flex items-center justify-center mb-4 transition-transform duration-300 group-hover:-translate-y-2 group-hover:shadow-lg relative overflow-hidden`}>
@@ -32,7 +33,7 @@ export default function CategorySection({ categories }: Props) {
                 <span className="font-bold text-slate-700 text-sm md:text-base group-hover:text-[#EE4D91] transition-colors">
                   {category.name}
                 </span>
-              </a>
+              </Link>
             );
           })}
         </div>

@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowRight, Sparkles } from 'lucide-react';
 import { motion } from 'motion/react';
+import { Link } from 'react-router-dom';
 
 export default function Hero() {
   return (
@@ -35,13 +36,13 @@ export default function Hero() {
               </p>
               
               <div className="flex flex-col sm:flex-row items-center gap-4 justify-center md:justify-start">
-                <button className="w-full sm:w-auto px-8 py-4 bg-[#EE4D91] text-white rounded-full font-bold text-lg hover:bg-[#d44180] transition-colors shadow-lg shadow-[#EE4D91]/30 flex items-center justify-center gap-2">
+                <Link to="/shop" className="w-full sm:w-auto px-8 py-4 bg-[#EE4D91] text-white rounded-full font-bold text-lg hover:bg-[#d44180] transition-colors shadow-lg shadow-[#EE4D91]/30 flex items-center justify-center gap-2">
                   Shop Now
                   <ArrowRight className="w-5 h-5" />
-                </button>
-                <button className="w-full sm:w-auto px-8 py-4 bg-white text-slate-800 rounded-full font-bold text-lg hover:bg-slate-50 transition-colors shadow-md flex items-center justify-center">
+                </Link>
+                <Link to="/shop?category=Toys" className="w-full sm:w-auto px-8 py-4 bg-white text-slate-800 rounded-full font-bold text-lg hover:bg-slate-50 transition-colors shadow-md flex items-center justify-center">
                   Explore Toys
-                </button>
+                </Link>
               </div>
             </motion.div>
           </div>
